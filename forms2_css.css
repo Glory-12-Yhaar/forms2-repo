@@ -1,0 +1,23 @@
+body{
+    background-color: rgb(139, 188, 188);
+}
+form{
+    margin: 100px;
+    margin-left: 400px;
+    margin-right: 400px;
+    margin-top: 2px;
+    padding: 20px;
+    background-color: white;
+    background-size: calc(100px, 200px);
+    text-align: center;
+    border-style: dashed;
+    border-radius: 6px;
+    border-color: #54b5bc;
+}
+header{
+    text-align: center;
+    background-color: #54b5bc;
+    color: #fff;
+    padding: 10px;
+    border-radius: 5px;
+}
